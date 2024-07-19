@@ -1,5 +1,3 @@
-Matchmaking Wiki
-
 ## 🎯 Purpose
 Growing small brands by growing audiences and cash flow.
 ## 👀 Vision
