@@ -11,52 +11,52 @@ To connect small e-commerce brands with micro-influencers for small-scale sponso
 - We need to do some market research so we can understand our positioning and marketing by April 2024
 ## 😊 Personas
 #### Brenda Brand
-> I AM MY BRAND
+**I AM MY BRAND**
 > I started my brand by making a product I believe in and managed to sell my product through my community connections and in local physical spaces. I want to grow my business and see content marketing and online advertising as a key part of that.
 ##### Motivations
-Growth
-Personal investment
-Financial independence
-Bootstrapping
-Mission in the product
+- Growth
+- Personal investment
+- Financial independence
+- Bootstrapping
+- Mission in the product
 ##### Needs & Wants
-Needs strategy to further the brand
-Increase outreach to a wider audience
-Good decision-making
-Quit my other sources of income
+- Needs strategy to further the brand
+- Increase outreach to a wider audience
+- Good decision-making
+- Quit my other sources of income
 ##### Pain Points
-I keep implementing short-term tactics and not a long-term strategy
-I am not a marketer, yet my growth needs it
-Not technically minded nor aware of SaaS products to improve workflow
-Worried about ad spend and effectiveness
-They cannot afford to pay for someone to take up the work
+- I keep implementing short-term tactics and not a long-term strategy
+- I am not a marketer, yet my growth needs it
+- Not technically minded nor aware of SaaS products to improve workflow
+- Worried about ad spend and effectiveness
+- They cannot afford to pay for someone to take up the work
 ##### Activities
-Shopify
-Woocommerce
-Facebook / Google ads
+- Shopify
+- Woocommerce
+- Facebook / Google ads
 
 ### Izzy Influencer (speculative)
-> UNDER 1K IN FOLLOWING
+**UNDER 1K IN FOLLOWING**
 > Every post is a chance to inspire, connect, and create a ripple of positivity in someone's day. Through authenticity and shared experiences, we build bridges that bring us closer together in this vast digital landscape.
 ##### Motivations
-Full-time influencer
-Financial independence
-Share personal style and lifestyle
-Bigger Audience
+- Full-time influencer
+- Financial independence
+- Share personal style and lifestyle
+- Bigger Audience
 ##### Needs & Wants
-To create quality and engaging content
-Monetisation
-Discover new trends and brands
-Collaborations
-To be known, trusted, and liked
+- To create quality and engaging content
+- Monetisation
+- Discover new trends and brands
+- Collaborations
+- To be known, trusted, and liked
 ##### Pain Points
-Being a creator with a small audience doesn't pay so it's hard to make a living from it
-Competition in a saturated market
-Managing time to come up with ideas and produce them
+- Being a creator with a small audience doesn't pay so it's hard to make a living from it
+- Competition in a saturated market
+- Managing time to come up with ideas and produce them
 ##### Activities
-YouTube
-TikTok
-Instagram
+- YouTube
+- TikTok
+- Instagram
 ## 🤕 Problems
 As a brand owner with an e-commerce store, I have had some success with my company, albeit not enough for it to be my primary source of income, something I wish to happen. I want to have more customers by growing my audience, but I don’t have a social media and content marketing strategy because:
 - I don't know how to create one
