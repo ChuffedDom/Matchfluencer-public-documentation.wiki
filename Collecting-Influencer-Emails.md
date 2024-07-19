@@ -1,6 +1,6 @@
 The aim of this work is to collect emails to reach out to up-and-coming influencers in the fashion and apparel genre.
 
-<iframe width="640" height="360" src="https://www.loom.com/embed/7e0679d282c6493ea7b27bf9649b7506?sid=dec56650-2df7-4c14-837d-df456fa2c8e7" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+https://www.loom.com/share/7e0679d282c6493ea7b27bf9649b7506?sid=78631b78-2a05-467a-a848-1eb126183f86
 
 ## Finding people
 Searching for terms such as:
